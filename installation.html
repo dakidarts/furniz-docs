@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation - Furniz Documentation</title>
+<meta name="description" content="Requirements, quick start and first-run setup for Furniz.">
+<link rel="canonical" href="https://furniz.dakidarts.com/installation.html">
+<meta property="og:title" content="Installation - Furniz Documentation">
+<meta property="og:description" content="Requirements, quick start and first-run setup for Furniz.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://furniz.dakidarts.com/installation.html">
+<meta property="og:image" content="https://furniz.dakidarts.com/assets/shots/home.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem('furniz-docs-theme');var m=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',t||(m?'dark':'light'));}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/css/docs.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="docs-brand" href="index.html">
+      <svg viewBox="0 0 48 48" fill="none" width="26" height="26" aria-hidden="true"><path d="M11 8h19v5H16v10h13v5H16v12h-5V8Z" fill="currentColor"/><path d="M16 20h26v5H16z" fill="currentColor"/><path d="M37 25h5v15h-5z" fill="currentColor"/></svg>
+      <span><strong>Furniz</strong><small>Documentation</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Documentation"><a class="site-nav__link" href="index.html">Home</a><a class="site-nav__link" href="features.html">Features</a><a class="site-nav__link is-active" href="installation.html">Install</a><a class="site-nav__link" href="configuration.html">Configure</a><a class="site-nav__link" href="studio.html">Content Studio</a><a class="site-nav__link" href="using-the-app.html">Using Furniz</a><a class="site-nav__link" href="licensing.html">Licensing</a><a class="site-nav__link" href="deployment.html">Deploy</a><a class="site-nav__link" href="faq.html">FAQ</a><a class="site-nav__link" href="changelog.html">Changelog</a></nav>
+    <div class="site-header__actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Search the docs"><i class="bi bi-search"></i></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme"><i class="bi bi-circle-half"></i></button>
+      <a class="btn btn--primary btn--sm" href="https://demo-furniz.dakidarts.com" target="_blank" rel="noopener">Live demo</a>
+      <button class="icon-btn menu-toggle" type="button" data-nav-open aria-label="Open menu"><i class="bi bi-list"></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <div class="mobile-menu__head"><span class="eyebrow eyebrow--plain">Menu</span><button class="icon-btn" type="button" data-nav-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+  <a href="index.html">Home</a><a href="features.html">Features</a><a href="installation.html">Install</a><a href="configuration.html">Configure</a><a href="studio.html">Content Studio</a><a href="using-the-app.html">Using Furniz</a><a href="licensing.html">Licensing</a><a href="deployment.html">Deploy</a><a href="faq.html">FAQ</a><a href="changelog.html">Changelog</a>
+  <a href="https://demo-furniz.dakidarts.com" target="_blank" rel="noopener">Live demo</a>
+</div>
+<div class="docs-shell">
+  <aside class="docs-sidebar" id="docsSidebar"><div class="docs-sidebar__head"><span class="eyebrow eyebrow--plain">Buyer manual</span><button type="button" class="docs-sidebar__close" data-sidebar-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div><nav class="docs-nav" aria-label="Documentation"><a class="docs-nav__link is-active" href="installation.html">Install</a><a class="docs-nav__link" href="configuration.html">Configure</a><a class="docs-nav__link" href="studio.html">Content Studio</a><a class="docs-nav__link" href="using-the-app.html">Using Furniz</a><a class="docs-nav__link" href="licensing.html">Licensing</a><a class="docs-nav__link" href="deployment.html">Deploy</a><a class="docs-nav__link" href="faq.html">FAQ</a><a class="docs-nav__link" href="changelog.html">Changelog</a></nav><div class="docs-sidebar__foot"><a href="#" class="docs-nav__link" data-print><i class="bi bi-printer"></i> Print / save as PDF</a><a href="https://demo-furniz.dakidarts.com" class="docs-nav__link" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live demo</a></div></aside>
+  <main id="main" class="docs-main">
+    <div class="container">
+      
+<div class="prose">
+<span class="eyebrow">Getting started</span>
+<h1 style="margin-top:1rem;">Installation</h1>
+<p style="margin-top:1rem;color:var(--muted);">Five minutes from a clean machine to a running storefront and console.</p>
+<div class="toc"><strong>On this page</strong><ol><li><a href="#requirements">Requirements</a></li><li><a href="#quickstart">Quick start</a></li><li><a href="#first-run">First run</a></li><li><a href="#tests">Running the tests</a></li></ol></div>
+<h2 id="requirements">Requirements</h2>
+<ul><li>Python <strong>3.11 - 3.14</strong></li><li>SQLite for development, PostgreSQL for production</li><li>No Node.js build step - the assets are checked in</li></ul>
+<h2 id="quickstart">Quick start</h2>
+<div class="code-block"><div class="code-block__bar"><span>bash</span><button type="button" class="code-block__copy" data-copy aria-label="Copy code"><i class="bi bi-clipboard"></i> Copy</button></div><pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+python manage.py migrate
+python manage.py seed_furniz --demo --create-owner
+python manage.py runserver</code></pre></div>
+<p>Open <a href="http://127.0.0.1:8000/">http://127.0.0.1:8000/</a> for the store and <a href="http://127.0.0.1:8000/space/">/space/</a> for the console. The seed prints the owner email and a one-time password.</p>
+<div class="callout"><i class="bi bi-info-circle" aria-hidden="true"></i><div><strong>Buyer tip</strong><p>seed_furniz --demo loads the full furniture catalogue, the CMS pages, menus and shop settings. Use seed_furniz --create-owner alone for an empty production site.</p></div></div>
+<h2 id="first-run">First run</h2>
+<ol><li>Sign in at <strong>/accounts/login/</strong> or <strong>/space/</strong>.</li><li>Open <strong>Space → Settings → Brand</strong> and replace the demo identity.</li><li>Open <strong>Settings → Theme</strong> and tune the colour tokens in both modes.</li><li>Add payment, SMTP and OAuth credentials under <strong>Settings → Integrations</strong>.</li><li>Replace the demo pages in <strong>Space → Pages</strong> with your own copy.</li></ol>
+<h2 id="tests">Running the tests</h2>
+<div class="code-block"><div class="code-block__bar"><span>bash</span><button type="button" class="code-block__copy" data-copy aria-label="Copy code"><i class="bi bi-clipboard"></i> Copy</button></div><pre><code>python manage.py check
+python manage.py makemigrations --check --dry-run
+python manage.py test apps</code></pre></div>
+</div>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div><strong>Furniz</strong> - furniture for the way you live. Built by Dakidarts.</div>
+    <div class="site-footer__links"><a href="index.html">Home</a><a href="faq.html">FAQ</a><a href="licensing.html">Licensing</a><a href="https://demo-furniz.dakidarts.com" target="_blank" rel="noopener">Demo</a></div>
+  </div>
+</footer>
+<div class="search-dialog" id="searchDialog" hidden>
+  <div class="search-dialog__card" role="dialog" aria-modal="true" aria-label="Search documentation">
+    <div class="search-dialog__head"><i class="bi bi-search" aria-hidden="true"></i><input type="search" id="docsSearchInput" placeholder="Search the manual..." autocomplete="off"><button class="icon-btn" type="button" data-search-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+    <div class="search-dialog__results" id="docsSearchResults"><p class="muted">Start typing to search installation, settings, Studio, payments and more.</p></div>
+  </div>
+</div>
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lightbox__bar"><span id="lightboxCaption"></span><button class="icon-btn" type="button" data-lightbox-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+  <img id="lightboxImage" src="" alt="">
+</div>
+<script src="assets/js/docs.js"></script>
+</body>
+</html>

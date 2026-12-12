@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://furniz.dakidarts.com/sitemap.xml

@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Furniz Documentation",
+    "url": "index.html",
+    "text": "The buyer manual for Furniz - a Django furniture storefront, service studio and visual CMS."
+  },
+  {
+    "title": "Features",
+    "url": "features.html",
+    "text": "Everything included in Furniz: storefront, CMS, commerce, services, newsletter, media, analytics and licensing."
+  },
+  {
+    "title": "Installation",
+    "url": "installation.html",
+    "text": "Requirements, quick start and first-run setup for Furniz."
+  },
+  {
+    "title": "Configuration",
+    "url": "configuration.html",
+    "text": "Branding, theme tokens, integrations, menus and languages in Furniz."
+  },
+  {
+    "title": "Content Studio",
+    "url": "studio.html",
+    "text": "How to build pages with the Furniz three-pane visual editor."
+  },
+  {
+    "title": "Using Furniz",
+    "url": "using-the-app.html",
+    "text": "Products, orders, service workspace, newsletter, support, media, banners and analytics."
+  },
+  {
+    "title": "Licensing",
+    "url": "licensing.html",
+    "text": "The Dakidarts, Codester and demo editions of Furniz and how LicenseHub works."
+  },
+  {
+    "title": "Deployment",
+    "url": "deployment.html",
+    "text": "Deploy Furniz on a VPS with Gunicorn and Nginx, and publish the docs site."
+  },
+  {
+    "title": "FAQ",
+    "url": "faq.html",
+    "text": "Common buyer questions about Furniz: hosting, editing, payments, upgrades and licensing."
+  },
+  {
+    "title": "Changelog",
+    "url": "changelog.html",
+    "text": "Release notes for Furniz."
+  },
+  {
+    "title": "Not found",
+    "url": "404.html",
+    "text": "That page is not here."
+  }
+]

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configuration - Furniz Documentation</title>
+<meta name="description" content="Branding, theme tokens, integrations, menus and languages in Furniz.">
+<link rel="canonical" href="https://furniz.dakidarts.com/configuration.html">
+<meta property="og:title" content="Configuration - Furniz Documentation">
+<meta property="og:description" content="Branding, theme tokens, integrations, menus and languages in Furniz.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://furniz.dakidarts.com/configuration.html">
+<meta property="og:image" content="https://furniz.dakidarts.com/assets/shots/home.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem('furniz-docs-theme');var m=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',t||(m?'dark':'light'));}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/css/docs.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="docs-brand" href="index.html">
+      <svg viewBox="0 0 48 48" fill="none" width="26" height="26" aria-hidden="true"><path d="M11 8h19v5H16v10h13v5H16v12h-5V8Z" fill="currentColor"/><path d="M16 20h26v5H16z" fill="currentColor"/><path d="M37 25h5v15h-5z" fill="currentColor"/></svg>
+      <span><strong>Furniz</strong><small>Documentation</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Documentation"><a class="site-nav__link" href="index.html">Home</a><a class="site-nav__link" href="features.html">Features</a><a class="site-nav__link" href="installation.html">Install</a><a class="site-nav__link is-active" href="configuration.html">Configure</a><a class="site-nav__link" href="studio.html">Content Studio</a><a class="site-nav__link" href="using-the-app.html">Using Furniz</a><a class="site-nav__link" href="licensing.html">Licensing</a><a class="site-nav__link" href="deployment.html">Deploy</a><a class="site-nav__link" href="faq.html">FAQ</a><a class="site-nav__link" href="changelog.html">Changelog</a></nav>
+    <div class="site-header__actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Search the docs"><i class="bi bi-search"></i></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme"><i class="bi bi-circle-half"></i></button>
+      <a class="btn btn--primary btn--sm" href="https://demo-furniz.dakidarts.com" target="_blank" rel="noopener">Live demo</a>
+      <button class="icon-btn menu-toggle" type="button" data-nav-open aria-label="Open menu"><i class="bi bi-list"></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <div class="mobile-menu__head"><span class="eyebrow eyebrow--plain">Menu</span><button class="icon-btn" type="button" data-nav-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+  <a href="index.html">Home</a><a href="features.html">Features</a><a href="installation.html">Install</a><a href="configuration.html">Configure</a><a href="studio.html">Content Studio</a><a href="using-the-app.html">Using Furniz</a><a href="licensing.html">Licensing</a><a href="deployment.html">Deploy</a><a href="faq.html">FAQ</a><a href="changelog.html">Changelog</a>
+  <a href="https://demo-furniz.dakidarts.com" target="_blank" rel="noopener">Live demo</a>
+</div>
+<div class="docs-shell">
+  <aside class="docs-sidebar" id="docsSidebar"><div class="docs-sidebar__head"><span class="eyebrow eyebrow--plain">Buyer manual</span><button type="button" class="docs-sidebar__close" data-sidebar-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div><nav class="docs-nav" aria-label="Documentation"><a class="docs-nav__link" href="installation.html">Install</a><a class="docs-nav__link is-active" href="configuration.html">Configure</a><a class="docs-nav__link" href="studio.html">Content Studio</a><a class="docs-nav__link" href="using-the-app.html">Using Furniz</a><a class="docs-nav__link" href="licensing.html">Licensing</a><a class="docs-nav__link" href="deployment.html">Deploy</a><a class="docs-nav__link" href="faq.html">FAQ</a><a class="docs-nav__link" href="changelog.html">Changelog</a></nav><div class="docs-sidebar__foot"><a href="#" class="docs-nav__link" data-print><i class="bi bi-printer"></i> Print / save as PDF</a><a href="https://demo-furniz.dakidarts.com" class="docs-nav__link" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live demo</a></div></aside>
+  <main id="main" class="docs-main">
+    <div class="container">
+      
+<div class="prose">
+<span class="eyebrow">Settings</span>
+<h1 style="margin-top:1rem;">Configuration</h1>
+<p style="margin-top:1rem;color:var(--muted);">Nothing that a buyer needs to change lives in code.</p>
+<div class="callout"><i class="bi bi-info-circle" aria-hidden="true"></i><div><strong>Where settings live</strong><p>Space → Settings has three tabs: Brand, Theme and Integrations. Every value is stored in the database and injected at render time.</p></div></div>
+<h2>Brand</h2>
+<p>Name, short name, wordmark tagline, legal name, tagline, description, contact emails and phone, studio address, timezone, domain, logos and favicon, social links, currency, announcement bar, footer copy, SEO defaults, marketplace links and feature flags.</p>
+<div class="code-block"><div class="code-block__bar"><span>django</span><button type="button" class="code-block__copy" data-copy aria-label="Copy code"><i class="bi bi-clipboard"></i> Copy</button></div><pre><code>{{ site.brand_name }}
+{{ site.support_email }}
+{% theme_css %}</code></pre></div>
+<h2>Theme</h2>
+<p>The theme workbench exposes the full token palette for light and dark mode plus the display and body font, base size, corner radius, default mode and custom CSS. Tokens become CSS variables after the stock stylesheet.</p>
+<div class="code-block"><div class="code-block__bar"><span>css</span><button type="button" class="code-block__copy" data-copy aria-label="Copy code"><i class="bi bi-clipboard"></i> Copy</button></div><pre><code>:root{--paper:#f7f5f1;--ink:#1c1a17;--accent:#b0602c;}
+html[data-theme=dark]{--paper:#12110f;--ink:#f2ede6;}</code></pre></div>
+<h2>Integrations</h2>
+<div class="table-wrap"><table><thead><tr><th>Group</th><th>What it configures</th></tr></thead><tbody>
+<tr><td>Payments</td><td>Stripe public/secret/webhook, PayPal client id/secret/webhook id/mode, Flutterwave keys and webhook hash.</td></tr>
+<tr><td>Email</td><td>SMTP, SendGrid, Mailgun or Postmark, sender name and address.</td></tr>
+<tr><td>Social sign-in</td><td>Google, GitHub, LinkedIn and Apple credentials.</td></tr>
+<tr><td>Storage &amp; CDN</td><td>AWS bucket, region, keys and a CloudFront domain.</td></tr>
+<tr><td>Analytics</td><td>Optional Google Analytics and Meta pixel ids.</td></tr>
+</tbody></table></div>
+<div class="callout"><i class="bi bi-info-circle" aria-hidden="true"></i><div><strong>Secrets</strong><p>Secret fields are encrypted with a key derived from DJANGO_SECRET_KEY. They are write-only: after saving they are never shown again. Leave a secret field blank to keep its current value.</p></div></div>
+<h2>Menus</h2>
+<p>Header and footer menus are records (<strong>Menu</strong> and <strong>MenuItem</strong>). The demo seeds Explore, Company, Support and Legal columns. Items can point at a URL or a CMS page.</p>
+<h2>Languages</h2>
+<p>Choose the enabled languages in Brand settings. The public switcher posts to Django's set_language and stores the choice in the furniz.lang cookie. UI catalogues live in locale/, content translations in each record.</p>
+<h2>Feature flags</h2>
+<p>Shop, services, projects, journal, testimonials, FAQ, newsletter, contact, search, wishlist and account surfaces can be switched off without deleting data.</p>
+<div class="callout"><i class="bi bi-tools" aria-hidden="true"></i><div><strong>Maintenance mode</strong><p>Brand settings also has maintenance mode with a message. Staff can still open the console while visitors see the maintenance page.</p></div></div>
+</div>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div><strong>Furniz</strong> - furniture for the way you live. Built by Dakidarts.</div>
+    <div class="site-footer__links"><a href="index.html">Home</a><a href="faq.html">FAQ</a><a href="licensing.html">Licensing</a><a href="https://demo-furniz.dakidarts.com" target="_blank" rel="noopener">Demo</a></div>
+  </div>
+</footer>
+<div class="search-dialog" id="searchDialog" hidden>
+  <div class="search-dialog__card" role="dialog" aria-modal="true" aria-label="Search documentation">
+    <div class="search-dialog__head"><i class="bi bi-search" aria-hidden="true"></i><input type="search" id="docsSearchInput" placeholder="Search the manual..." autocomplete="off"><button class="icon-btn" type="button" data-search-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+    <div class="search-dialog__results" id="docsSearchResults"><p class="muted">Start typing to search installation, settings, Studio, payments and more.</p></div>
+  </div>
+</div>
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lightbox__bar"><span id="lightboxCaption"></span><button class="icon-btn" type="button" data-lightbox-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+  <img id="lightboxImage" src="" alt="">
+</div>
+<script src="assets/js/docs.js"></script>
+</body>
+</html>
