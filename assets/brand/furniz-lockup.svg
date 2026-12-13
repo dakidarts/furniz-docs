@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" role="img" aria-label="Furniz Documentation">
+  <rect width="480" height="120" fill="#1c1a17"/>
+  <g transform="translate(28 24) scale(1.5)">
+    <path d="M11 8h19v5H16v10h13v5H16v12h-5V8Z" fill="#f7f5f1"/>
+    <path d="M16 20h26v5H16z" fill="#c07a45"/>
+    <path d="M37 25h5v15h-5z" fill="#f7f5f1"/>
+  </g>
+  <text x="124" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#f7f5f1">Furniz</text>
+  <text x="126" y="90" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="5" fill="#a79e91">DOCUMENTATION</text>
+  <rect x="28" y="104" width="424" height="1" fill="#332e28"/>
+</svg>
