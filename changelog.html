@@ -13,6 +13,7 @@
 <meta property="og:image" content="https://furniz.dakidarts.com/assets/shots/home.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script>(function(){try{var t=localStorage.getItem('furniz-docs-theme');var m=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',t||(m?'dark':'light'));}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
 <link rel="stylesheet" href="assets/css/docs.css">
 
 </head>
@@ -46,6 +47,18 @@
 <div class="prose">
 <span class="eyebrow">Releases</span>
 <h1 style="margin-top:1rem;">Changelog</h1>
+<h2>Editor, media and storefront expansion</h2>
+<ul>
+<li><strong>Email Studio</strong> - visual block editor for email templates with a 17-block library, media-library image picker, rich text, undo/redo, device preview and rendered gallery previews. Transactional and notification emails (receipts, status, proposals, statements, support replies, stock alerts, account emails) are overridden by active templates with their event key; send counts and last-sent timestamps are tracked.</li>
+<li><strong>Banner Studio</strong> - strip and popup templates with images and YouTube/Vimeo/MP4 video, copy and rich body, secondary CTA, delay, frequency, path targeting and live preview. Popup impressions fire when they open; performance tab with events.</li>
+<li><strong>Content Studio left rail</strong> - SEO &amp; sharing panel (title, description, canonical URL, social image, robots, sitemap/search toggles, live search preview), Theme token panel (light and dark palette, fonts, size, radius), improved page switcher and primary button contrast.</li>
+<li><strong>SEO end to end</strong> - page canonical URL and social image fields, Open Graph and Twitter tags, noindex-aware sitemap and canonical detail URLs.</li>
+<li><strong>Media library</strong> - right-side telemetry and actions drawer, usage tracking, search/sort, drag-and-drop upload, protected bulk delete, S3 + CloudFront URL resolution and local-to-CDN sync with storage tests.</li>
+<li><strong>Customer account</strong> - fully redesigned two-pane desk with profile photo upload/remove, left navigation, mobile tab bar, dark mode and RTL support.</li>
+<li><strong>Payments</strong> - provider verification fixes, partial/full refunds across Stripe, PayPal, Flutterwave and offline methods, webhook retry handling, payment health page, payment links and richer order reconciliation.</li>
+<li><strong>Storefront</strong> - quick-add product cards and cart rows now call the real cart endpoints; public pages show Django messages; banners and popups render from the new templates.</li>
+<li><strong>Console shell</strong> - sidebar follows the site's theme tokens, uses the configured logo, and star icons were removed from the chrome.</li>
+</ul>
 <h2>1.0.0 - first release</h2>
 <ul>
 <li>Studio autosave every 45 seconds, command palette (Ctrl/Cmd + K), layers filter and lock-aware conflict resolution.</li>
